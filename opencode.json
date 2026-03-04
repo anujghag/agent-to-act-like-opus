@@ -1,0 +1,18 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "instructions": [
+    "AGENTS.md"
+  ],
+
+  "model": "ollama/llama3.1:70b",
+
+  "agents": {
+    "think":   { "model": "ollama/llama3.1:70b" },
+    "plan":    { "model": "ollama/llama3.1:70b" },
+    "execute": { "model": "ollama/qwen2.5-coder:32b" },
+    "debug":   { "model": "ollama/qwen2.5-coder:32b" },
+    "present": { "model": "ollama/llama3.1:70b" },
+    "build":   { "model": "ollama/qwen2.5-coder:32b" }
+  }
+}
